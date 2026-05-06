@@ -1,0 +1,61 @@
+DATABASE_URL manquant : configurez backend/.env avec l URL PostgreSQL Neon.
+PrismaClientKnownRequestError: 
+Invalid `prisma.user.findUnique()` invocation:
+
+
+
+    at zr.handleRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:8286)
+    at zr.handleAndLogRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7581)
+    at zr.request (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async a (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:75:6862)
+    at async file:///C:/Users/Perso/TASUR/backend/src/routes/api.js:214:16 {
+  code: 'ECONNREFUSED',
+  meta: { modelName: 'User' },
+  clientVersion: '7.8.0'
+}
+PrismaClientKnownRequestError: 
+Invalid `prisma.user.findUnique()` invocation:
+
+
+
+    at zr.handleRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:8286)
+    at zr.handleAndLogRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7581)
+    at zr.request (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async a (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:75:6862)
+    at async file:///C:/Users/Perso/TASUR/backend/src/routes/api.js:214:16 {
+  code: 'ECONNREFUSED',
+  meta: { modelName: 'User' },
+  clientVersion: '7.8.0'
+}
+PrismaClientKnownRequestError: 
+Invalid `prisma.user.findUnique()` invocation:
+
+
+
+    at zr.handleRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:8286)
+    at zr.handleAndLogRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7581)
+    at zr.request (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async a (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:75:6862)
+    at async file:///C:/Users/Perso/TASUR/backend/src/routes/api.js:214:16 {
+  code: 'ECONNREFUSED',
+  meta: { modelName: 'User' },
+  clientVersion: '7.8.0'
+}
+PrismaClientKnownRequestError: 
+Invalid `prisma.user.findUnique()` invocation:
+
+
+
+    at zr.handleRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:8286)
+    at zr.handleAndLogRequestError (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7581)
+    at zr.request (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:65:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async a (C:\Users\Perso\TASUR\backend\node_modules\@prisma\client\runtime\client.js:75:6862)
+    at async file:///C:/Users/Perso/TASUR/backend/src/routes/api.js:214:16 {
+  code: 'ECONNREFUSED',
+  meta: { modelName: 'User' },
+  clientVersion: '7.8.0'
+}
